@@ -1,10 +1,10 @@
 {
-  "tag_name": "v0.27.0",
+  "tag_name": "v0.28.0",
   "assets": [
     {
-      "name": "RelayDesk-v0.27.0.exe",
-      "size": 8263680,
-      "digest": "sha256:5dc4920cc4a445040adbceba3069009a147dd10d503510111f4748db2c460b11"
+      "name": "RelayDesk-v0.28.0.exe",
+      "size": 8267264,
+      "digest": "sha256:18aa419eaadc3e986317891310d3c7e9aebde14a8ded3dac6a16a40e5385ed7b"
     }
   ]
 }
