@@ -1,15 +1,15 @@
 {
-  "tag_name": "v0.56.0",
+  "tag_name": "v0.57.0",
   "assets": [
     {
-      "name": "RelayDesk-v0.56.0.exe",
-      "size": 9816064,
-      "digest": "sha256:4f693d4a0e2b1104a49c47a7b7aa208cc7db633870be9727d966feca2dfa24ce"
+      "name": "RelayDesk-v0.57.0.exe",
+      "size": 9817088,
+      "digest": "sha256:dd4a252d7cf6ffb748ba027d41438cd644eef1a64f4b09be4745e43864add5b6"
     },
     {
-      "name": "RelayDesk-Setup-v0.56.0.exe",
-      "size": 6552172,
-      "digest": "sha256:834507eeeebbf98d9049fc95e949f4a87a5bb25f58e1e51209747c390ae37b50"
+      "name": "RelayDesk-Setup-v0.57.0.exe",
+      "size": 6550665,
+      "digest": "sha256:66515d39192d1749d42c330fc21ea65c6d36a6cebc25283690b61b8dd54e58cf"
     }
   ]
 }
